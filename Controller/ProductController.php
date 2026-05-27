@@ -10,6 +10,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (isset($_POST['createNewProduct'])) {
         $product->createProduct();
     }
+    
     // Update a product
     if (isset($_POST['updateProduct'])) {
         $product->updateProduct();
